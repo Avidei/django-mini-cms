@@ -2,6 +2,8 @@
 
 A lightweight Django mini-CMS for publishing posts with images and tags via the admin panel, complete with keyword search and an RSS feed.
 
+![MiniCMS Preview](docs/preview.png)
+
 ## Features
 
 - **Admin Publishing:** Create, edit, and manage posts directly through the built-in Django admin interface.
