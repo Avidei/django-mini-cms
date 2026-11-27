@@ -1,0 +1,1 @@
+from .models import Headerfrom .forms import SearchFormdef header_logo(request):    return {        "logo": Header.objects.first()    }def search_form(request):    return {        'search_form': SearchForm()    }
